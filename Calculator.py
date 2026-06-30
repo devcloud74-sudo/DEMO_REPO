@@ -12,3 +12,5 @@ class Calculator:
         if b == 0:
             return "Error: Division by zero"
         return a / b
+  def power(self, a, b):
+        return a ** b
